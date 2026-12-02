@@ -1,0 +1,6 @@
+tier,sessions,profiles
+Http,208,4
+SpoofedHttp,104,2
+BrowserIdle,312,6
+BrowserScripted,364,7
+BrowserHumanlike,156,3

@@ -1,0 +1,5 @@
+label,device,sessions,people,profiles
+human,desktop,72,44.0,
+human,mobile,34,22.0,
+nonhuman,desktop,936,,18.0
+nonhuman,unknown,208,,4.0
