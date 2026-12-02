@@ -4,12 +4,14 @@ namespace ClientsOrchestrator;
 
 public static class ExternalBot
 {
-    public const string PythonExe = @"D:\Projects\ClientsOrchestrator\.venv\Scripts\python.exe";
     public const string NodeExe = "node";
 
     // bin/Debug/netX/ -> project directory (where the scripts live)
     static readonly string ProjectDir =
         Path.GetFullPath(Path.Combine(AppContext.BaseDirectory, "..", "..", ".."));
+
+    public static readonly string PythonExe =
+        Path.Combine(ProjectDir, ".venv", "Scripts", "python.exe");
 
     static readonly HttpClient Http = new();
 
