@@ -1,0 +1,7 @@
+tier,FirstInteractionMs,MouseStraightness,MouseTimeStd
+Human,6.6,36.8,35.8
+Http,,,
+SpoofedHttp,,,
+BrowserIdle,99.4,100.0,99.7
+BrowserScripted,0.0,85.7,85.7
+BrowserHumanlike,0.0,0.0,0.0

@@ -1,0 +1,35 @@
+,layer,missing_pct,missing_pct_when_js,missing_pct_when_no_js,nature
+JA4_a,Transport,0.0,0.0,0.0,none
+JA4_b,Transport,0.0,0.0,0.0,none
+JA4_c,Transport,0.0,0.0,0.0,none
+CipherCount,Transport,0.0,0.0,0.0,none
+UserAgent,HTTP,4.2,0.0,16.7,partial
+HasAcceptLang,HTTP,0.0,0.0,0.0,none
+HasSecChUa,HTTP,0.0,0.0,0.0,none
+ServerUaFamily,HTTP,4.2,0.0,16.7,partial
+ServerPlatform,HTTP,4.2,0.0,16.7,partial
+ServerLanguage,HTTP,12.5,0.0,50.0,partial
+JsExecuted,Browser/JS,0.0,0.0,0.0,none
+JsUaFamily,Browser/JS,25.0,0.0,100.0,structural: client did not run JS
+JsPlatformRaw,Browser/JS,25.0,0.0,100.0,structural: client did not run JS
+JsPlatform,Browser/JS,25.0,0.0,100.0,structural: client did not run JS
+JsLanguage,Browser/JS,25.0,0.0,100.0,structural: client did not run JS
+ResourceCount,Browser/JS,25.0,0.0,100.0,structural: client did not run JS
+WebDriverDetected,Browser/JS,25.0,0.0,100.0,structural: client did not run JS
+Cores,Browser/JS,25.0,0.0,100.0,structural: client did not run JS
+OuterInnerDiff,Browser/JS,25.0,0.0,100.0,structural: client did not run JS
+MouseMoves,Behaviour,25.0,0.0,100.0,structural: client did not run JS
+Clicks,Behaviour,25.0,0.0,100.0,structural: client did not run JS
+Scrolls,Behaviour,25.0,0.0,100.0,structural: client did not run JS
+KeyDowns,Behaviour,25.0,0.0,100.0,structural: client did not run JS
+Touches,Behaviour,25.0,0.0,100.0,structural: client did not run JS
+UntrustedEvents,Behaviour,25.0,0.0,100.0,structural: client did not run JS
+FirstInteractionMs,Behaviour,50.3,33.8,100.0,by design: NA = no mouse/interaction event (or no JS)
+MouseDist,Behaviour,25.0,0.0,100.0,structural: client did not run JS
+MouseStraightness,Behaviour,78.0,70.7,100.0,by design: NA = no mouse/interaction event (or no JS)
+MouseTimeStd,Behaviour,77.8,70.5,100.0,by design: NA = no mouse/interaction event (or no JS)
+HtmlToCssDeltaMs,Timing,20.8,0.0,83.3,partial
+IAT_Mean,Timing,20.8,0.0,83.3,partial
+IAT_Std,Timing,20.8,0.0,83.3,partial
+HeaderConsistencyScore,Cross-layer,25.0,0.0,100.0,structural: client did not run JS
+JsUaMatch,Cross-layer,25.0,0.0,100.0,structural: client did not run JS

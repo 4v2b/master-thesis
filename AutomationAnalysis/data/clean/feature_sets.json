@@ -1,0 +1,59 @@
+{
+  "feature_sets": {
+    "Transport": [
+      "CipherCount",
+      "ExtCount",
+      "AlpnH2",
+      "AlpnH1"
+    ],
+    "HTTP": [
+      "HasAcceptLang",
+      "HasSecChUa",
+      "HasUserAgent",
+      "UaHeadless"
+    ],
+    "Browser/JS": [
+      "JsExecuted",
+      "WebDriverDetected",
+      "ResourceCount",
+      "OuterInnerDiff"
+    ],
+    "Behaviour": [
+      "MouseMoves",
+      "Clicks",
+      "Scrolls",
+      "KeyDowns",
+      "Touches",
+      "UntrustedEvents",
+      "MouseDist",
+      "FirstInteractionMs",
+      "MouseStraightness",
+      "MouseTimeStd",
+      "NoInteraction",
+      "NoStroke"
+    ],
+    "Timing": [
+      "HtmlToCssDeltaMs",
+      "IAT_Mean",
+      "IAT_Std",
+      "NoTiming"
+    ],
+    "Cross-layer": [
+      "UaFamilyMatch",
+      "PlatformMatch",
+      "LanguageMatch",
+      "JsUaMatch",
+      "ChromiumNoClientHints",
+      "BrowserUaNoH2",
+      "HeaderConsistencyScore"
+    ]
+  },
+  "excluded": {
+    "ServerUaFamily / ServerPlatform / ServerLanguage / JsUaFamily / JsPlatform / JsPlatformRaw / JsLanguage": "ідентифікатори середовища; лише для формування ознак узгодженості між рівнями",
+    "JA4_b / JA4_c": "відбитки клієнта, що можуть розкривати тип генератора трафіку; лише для діагностики",
+    "Cores": "характеристика апаратного середовища; усі автоматизовані клієнти запускалися на одній машині",
+    "UserAgent": "рядок User-Agent не використовується безпосередньо; на його основі сформовано ознаки HasUserAgent та UaHeadless",
+    "session_id / label / client_type / user_id / family / tier / group / device": "ідентифікатори, цільова мітка та характеристики групування; не використовуються як ознаки",
+    "TlsVersion / SniPresent": "ознаки мають одне й те саме значення в усьому очищеному наборі даних; вилучені з наборів ознак моделей і збережені під префіксом x_ для діагностичного аналізу"
+  }
+}

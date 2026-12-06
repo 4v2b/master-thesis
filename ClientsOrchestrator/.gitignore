@@ -1,0 +1,142 @@
+
+# =========================
+# .NET / C#
+# =========================
+
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rtifacts/
+[Tt]est[Rr]esult*/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.pdb
+*.dll
+*.exe
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# =========================
+# Node.js
+# =========================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.npm/
+.yarn/
+.pnp.*
+.next/
+.nuxt/
+dist/
+coverage/
+
+# Keep package manifests and lockfiles tracked
+# package.json
+# package-lock.json
+
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+build/
+develop-eggs/
+dist/
+eggs/
+wheels/
+*.egg-info/
+pip-wheel-metadata/
+
+# Testing / linting
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# =========================
+# IDEs / Editors
+# =========================
+
+.vs/
+.idea/
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# =========================
+# OS
+# =========================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# =========================
+# Environment / Secrets
+# =========================
+
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+
+# =========================
+# Temporary files
+# =========================
+
+*.tmp
+*.temp
+*.bak
+*.swp
+*.orig
+*.log
+
+# =========================
+# Playwright
+# =========================
+
+playwright-report/
+test-results/
+blob-report/
+
+# =========================
+# Selenium
+# =========================
+
+# Do not commit downloaded browser drivers
+# unless they are intentionally part of the experiment.
+# chromedriver.exe
+# geckodriver.exe
